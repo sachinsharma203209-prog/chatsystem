@@ -1,0 +1,12 @@
+.widget-window {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 12px;
+  width: 320px;
+  background: #fff;
+}
+
+.widget-empty {
+  color: #64748b;
+  margin-bottom: 8px;
+}
